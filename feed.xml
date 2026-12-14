@@ -13,19 +13,19 @@
     <ContactPhone>79608844988</ContactPhone>
     <ManagerName>Артём</ManagerName>
     <ContactMethod>По телефону и в сообщениях</ContactMethod>
-    <AdType>Товар приобретен на продажу</AdType>
+    <AdType>Товар куплен на продажу</AdType>
     <Condition>Б/у</Condition>
     <ListingFee>Package</ListingFee>
     <GoodsType>Шкафы, комоды и стеллажи</GoodsType>
     <GoodsSubType>Стеллажи и этажерки</GoodsSubType>
     <Availability>В наличии</Availability>
     <Color>Белый</Color>
-    <Type>Стеллаж</Type>
     <Material>Металл</Material>
     <ColorName>Белый</ColorName>
     <Width>400</Width>
     <Height>180</Height>
     <Depth>50</Depth>
+    <ShelvingType>Стеллаж</ShelvingType>
     <Images>
       <Image url="https://raw.githubusercontent.com/79608844988t-lgtm/setra-ozon-media/avito-home/img/HOME-1214-01_1.jpg"/>
       <Image url="https://raw.githubusercontent.com/79608844988t-lgtm/setra-ozon-media/avito-home/img/HOME-1214-01_2.jpg"/>
@@ -52,6 +52,7 @@
     <GoodsType>Запчасти</GoodsType>
     <SparePartType>Электрооборудование</SparePartType>
     <Availability>В наличии</Availability>
+    <ProductType>Для автомобилей</ProductType>
     <Images>
       <Image url="https://raw.githubusercontent.com/79608844988t-lgtm/setra-ozon-media/avito-home/img/HOME-1214-02_1.jpg"/>
     </Images>
