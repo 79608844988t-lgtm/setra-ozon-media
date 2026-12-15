@@ -3,7 +3,7 @@
   <Ad>
     <Id>HOME-1214-01</Id>
     <AvitoId>8599760322</AvitoId>
-    <Category>Оборудование для бизнеса</Category>
+    <Category>Готовый бизнес и оборудование</Category>
     <Title>Стеллаж двухсторонний 4 м, 4 полки, металл</Title>
     <Description><![CDATA[<p>Торговый стеллаж-гондола, двухсторонний (островной) — доступ к полкам с двух сторон.</p>
 <p>- Длина: 4 м<br>- Высота: 1,8 м<br>- Полки трёх типоразмеров: 500 / 400 / 300 мм<br>- 4 полки на сторону, высота регулируется (полки на зацепах, перфорация по всей высоте)<br>- 5 опорных ног, конструкция устойчивая<br>- Металл, белый цвет<br>- Состояние б/у: потёртости и царапины от эксплуатации, без гнутых элементов и ржавчины, полностью рабочий</p>
@@ -16,13 +16,14 @@
     <ContactMethod>По телефону и в сообщениях</ContactMethod>
     <Condition>Б/у</Condition>
     <ListingFee>Package</ListingFee>
-    <GoodsType>Торговое</GoodsType>
-    <GoodsSubType>Мебель</GoodsSubType>
+    <GoodsType>Оборудование для бизнеса</GoodsType>
+    <GoodsSubType>Торговое</GoodsSubType>
     <FurnitureType>Стеллажи</FurnitureType>
     <Purpose>Универсальный</Purpose>
     <Material>Металл</Material>
     <Construction>Разборный</Construction>
     <Setup>Островная</Setup>
+    <Availability>В наличии</Availability>
     <Images>
       <Image url="https://raw.githubusercontent.com/79608844988t-lgtm/setra-ozon-media/avito-home/img/HOME-1214-01_1.jpg"/>
       <Image url="https://raw.githubusercontent.com/79608844988t-lgtm/setra-ozon-media/avito-home/img/HOME-1214-01_2.jpg"/>
