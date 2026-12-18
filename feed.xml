@@ -78,8 +78,13 @@
     <Condition>Новое</Condition>
     <ListingFee>Package</ListingFee>
     <GoodsType>Для дома</GoodsType>
-    <ProductsType>Роботы-пылесосы</ProductsType>
     <Availability>В наличии</Availability>
+    <ProductType>Пылесосы и запчасти</ProductType>
+    <GoodsSubType>Пылесосы</GoodsSubType>
+    <ProductSubType>Роботы-пылесосы</ProductSubType>
+    <CountryExpedition>Китай</CountryExpedition>
+    <Vendor>Dreame</Vendor>
+    <Model>X50 Master</Model>
     <Images>
       <Image url="https://raw.githubusercontent.com/79608844988t-lgtm/setra-ozon-media/avito-home/img/HOME-1218-03_1.jpg"/>
       <Image url="https://raw.githubusercontent.com/79608844988t-lgtm/setra-ozon-media/avito-home/img/HOME-1218-03_2.jpg"/>
