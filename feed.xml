@@ -56,4 +56,34 @@
       <Image url="https://raw.githubusercontent.com/79608844988t-lgtm/setra-ozon-media/avito-home/img/HOME-1218-01_4.jpg"/>
     </Images>
   </Ad>
+  <Ad>
+    <Id>HOME-1218-02</Id>
+    <Category>Мебель и интерьер</Category>
+    <Title>Стеллаж двухсторонний 4 м, 4 полки, металл</Title>
+    <Description><![CDATA[<p>Двухсторонний стеллаж — полки и доступ с двух сторон, удобно ставить посередине комнаты, гаража или сарая.</p>
+<p>- Длина: 4 м<br>- Высота: 1,8 м<br>- Полки трёх типоразмеров: 500 / 400 / 300 мм<br>- 4 полки на сторону, высота полок регулируется (зацепы, перфорация по всей высоте)<br>- 5 опорных ног, устойчивый<br>- Металл, белый цвет<br>- Состояние б/у: есть потёртости и царапины, без ржавчины и погнутых элементов, полностью рабочий</p>
+<p>Разобран для перевозки.</p>
+<p>Самовывоз: х. Киляковка, ул. Лазоревая, 7. Пишите в сообщения или звоните.</p>]]></Description>
+    <Price>20000</Price>
+    <Address>Волгоградская область, Среднеахтубинский р-н, х. Киляковка, пер. Лазоревый, 7</Address>
+    <ContactPhone>79608844988</ContactPhone>
+    <ManagerName>Артём</ManagerName>
+    <ContactMethod>По телефону и в сообщениях</ContactMethod>
+    <AdType>Товар приобретен на продажу</AdType>
+    <Condition>Б/у</Condition>
+    <ListingFee>Package</ListingFee>
+    <GoodsType>Шкафы, комоды и стеллажи</GoodsType>
+    <GoodsSubType>Стеллажи и этажерки</GoodsSubType>
+    <Type>Стеллаж</Type>
+    <Material>Металл</Material>
+    <Color>Белый</Color>
+    <Availability>В наличии</Availability>
+    <Width>400</Width>
+    <Height>180</Height>
+    <Depth>50</Depth>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/79608844988t-lgtm/setra-ozon-media/avito-home/img/HOME-1218-02_1.jpg"/>
+      <Image url="https://raw.githubusercontent.com/79608844988t-lgtm/setra-ozon-media/avito-home/img/HOME-1218-02_2.jpg"/>
+    </Images>
+  </Ad>
 </Ads>
