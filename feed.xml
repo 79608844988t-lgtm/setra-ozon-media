@@ -2,6 +2,7 @@
 <Ads formatVersion="3" target="Avito.ru">
   <Ad>
     <Id>HOME-1214-01</Id>
+    <AvitoId>8599760322</AvitoId>
     <Category>Оборудование для бизнеса</Category>
     <Title>Стеллаж двухсторонний 4 м, 4 полки, металл</Title>
     <Description><![CDATA[<p>Торговый стеллаж-гондола, двухсторонний (островной) — доступ к полкам с двух сторон.</p>
@@ -58,6 +59,32 @@
     <Originality>Оригинал</Originality>
     <Images>
       <Image url="https://raw.githubusercontent.com/79608844988t-lgtm/setra-ozon-media/avito-home/img/HOME-1214-02_1.jpg"/>
+    </Images>
+  </Ad>
+  <Ad>
+    <Id>HOME-1218-01</Id>
+    <Category>Бытовая техника</Category>
+    <Title>Робот-пылесос Dreame X50 Master, новый</Title>
+    <Description><![CDATA[<p>Робот-пылесос Dreame X50 Master (RLX86CE-1) — полностью новый, в запечатанной заводской коробке. Не включался, комплект полный.</p>
+<p>- Мощность всасывания: до 20 000 Па (Vormax)<br>- VersaLift: проезжает препятствия до 8 см (поднимает камеру и датчики)<br>- Поднимающаяся швабра и выдвижная боковая щётка<br>- Двойная антизапутывающаяся щётка<br>- PowerDock 24,9 см: станция с автоматическим наполнением и сливом воды<br>- Управление через приложение и голосовой ассистент<br>- Дата производства: 10/2025</p>
+<p>Комплект: станция, робот, быстрая инструкция, аксессуары для подключения воды.</p>
+<p>Самовывоз: Москва, ул. Бориса Пастернака, 23. Пишите в сообщения или звоните.</p>]]></Description>
+    <Price>93000</Price>
+    <Address>Москва, улица Бориса Пастернака, 23</Address>
+    <ContactPhone>79608844988</ContactPhone>
+    <ManagerName>Артём</ManagerName>
+    <ContactMethod>По телефону и в сообщениях</ContactMethod>
+    <AdType>Товар приобретен на продажу</AdType>
+    <Condition>Новое</Condition>
+    <ListingFee>Package</ListingFee>
+    <GoodsType>Для дома</GoodsType>
+    <ProductsType>Пылесосы</ProductsType>
+    <Availability>В наличии</Availability>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/79608844988t-lgtm/setra-ozon-media/avito-home/img/HOME-1218-01_1.jpg"/>
+      <Image url="https://raw.githubusercontent.com/79608844988t-lgtm/setra-ozon-media/avito-home/img/HOME-1218-01_2.jpg"/>
+      <Image url="https://raw.githubusercontent.com/79608844988t-lgtm/setra-ozon-media/avito-home/img/HOME-1218-01_3.jpg"/>
+      <Image url="https://raw.githubusercontent.com/79608844988t-lgtm/setra-ozon-media/avito-home/img/HOME-1218-01_4.jpg"/>
     </Images>
   </Ad>
 </Ads>
