@@ -32,6 +32,7 @@
   </Ad>
   <Ad>
     <Id>HOME-1218-01</Id>
+    <AvitoId>8476411123</AvitoId>
     <Category>Бытовая техника</Category>
     <Title>Робот-пылесос Dreame X50 Master, новый</Title>
     <Description><![CDATA[<p>Робот-пылесос Dreame X50 Master (RLX86CE-1) — полностью новый, в запечатанной заводской коробке. Не включался, комплект полный.</p>
@@ -79,13 +80,13 @@
     <ListingFee>Package</ListingFee>
     <GoodsType>Шкафы, комоды и стеллажи</GoodsType>
     <GoodsSubType>Стеллажи и этажерки</GoodsSubType>
-    <Type>Стеллаж</Type>
     <Material>Металл</Material>
     <Color>Белый</Color>
     <Availability>В наличии</Availability>
     <Width>400</Width>
     <Height>180</Height>
     <Depth>50</Depth>
+    <ShelvingType>Стеллаж</ShelvingType>
     <Images>
       <Image url="https://raw.githubusercontent.com/79608844988t-lgtm/setra-ozon-media/avito-home/img/HOME-1218-02_1.jpg"/>
       <Image url="https://raw.githubusercontent.com/79608844988t-lgtm/setra-ozon-media/avito-home/img/HOME-1218-02_2.jpg"/>
